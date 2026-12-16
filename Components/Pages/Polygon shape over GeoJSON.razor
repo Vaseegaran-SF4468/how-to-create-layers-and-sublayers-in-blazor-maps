@@ -1,14 +1,14 @@
-﻿@page "/polygon-shape-over-OSM"
-
+@page "/polygon-shape-over-geoJSON"
+@rendermode InteractiveServer
 
 @using Syncfusion.Blazor.Maps
 
-<SfMaps Height="750px">
-    <MapsZoomSettings Enable="true" ZoomFactor="5"/>
+<SfMaps Height="700px">
+    <MapsZoomSettings Enable="true" ZoomFactor="3" />
     <MapsCenterPosition Latitude="47.24515117294152" Longitude="7.371116586176754"></MapsCenterPosition>
     <MapsLayers>
-        <MapsLayer UrlTemplate="https://tile.openstreetmap.org/level/tileX/tileY.png" TValue="string"></MapsLayer>
-        <MapsLayer ShapeData='new {dataOptions = "GermanyShape.json"}'
+         <MapsLayer ShapeData='new {dataOptions= "Europe.json"}' TValue="string"></MapsLayer>
+          <MapsLayer ShapeData='new {dataOptions = "GermanyShape.json"}'
                    Type="Syncfusion.Blazor.Maps.Type.SubLayer" TValue="string">
             <MapsPolygons>
                 <MapsPolygon Points="GermanyPoints" Fill="#D1A121" Opacity="0.7" BorderColor="#D1A121" BorderWidth="7" BorderOpacity="1"></MapsPolygon>
